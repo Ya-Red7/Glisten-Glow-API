@@ -1,0 +1,7 @@
+package com.glistenglow.models
+import kotlinx.serialization.Serializable
+
+@Serializable
+data class ErrorResponse (
+    val error: String
+)
